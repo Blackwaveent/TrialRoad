@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trial Road</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="game">
+    <h1>⚔️ TEST WORKS</h1>
+
+    <div class="card">
+      <h2>🏕️ Campfire</h2>
+      <p id="story">Borun watches you silently by the fire...</p>
+<p id="companion">"We’ll see if you are worthy of this road."</p>
+    </div>
+
+    <div class="card">
+      <h2>👹 Weekly Boss</h2>
+      <p><strong>Goblin Warlord</strong></p>
+      <p>HP: <span id="bossHp">150</span></p>
+    </div>
+
+    <div class="card">
+      <h2>⚔ Actions</h2>
+      <button onclick="logWorkout()">Log Workout (-30 HP)</button>
+      <button onclick="resetBoss()">Reset Boss</button>
+    </div>
+
+    <div class="card">
+     <div class="card">
+  <h2>🧬 Race</h2>
+  <p id="raceText">Human</p>
+  <button onclick="setRace('Human')">Human</button>
+  <button onclick="setRace('Giant')">Giant</button>
+  <button onclick="setRace('Elf')">Elf</button>
+</div>
+        <h2>⭐ XP</h2>
+      <p id="xp">0 XP</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
